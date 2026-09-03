@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+<title>cabinet1</title>
+<style>
+.quantity{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:50px;
+}
+
+button{
+    width:40px;
+    height:40px;
+    font-size:22px;
+    cursor:pointer;
+}
+
+input{
+    width:50px;
+    height:40px;
+    text-align:center;
+    font-size:18px;
+}
+</style>
+</head>
+
+<body class="bg-[#F7F3EF]">
+
+<div class="max-w-6xl mx-auto p-6">
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col lg:flex-row">
+
+    <!-- Product Image -->
+    <div class="lg:w-1/2">
+        <img src="https://res.cloudinary.com/nryhbkhj/image/upload/v1788443731/cabinet1.avif"
+             class="w-full h-full object-cover"
+             alt="Chair">
+    </div>
+
+    <!-- Product Details -->
+    <div class="lg:w-1/2 p-8 flex flex-col justify-between">
+
+        <div>
+
+            <!-- Title -->
+            <h1 class="text-4xl font-bold text-[#3A2618]">
+                Modern Green cabinet
+            </h1>
+
+            <!-- Price -->
+            <p class="text-3xl text-[#8B5E3C] font-bold mt-4">
+                ₹5,000
+            </p>
+			
+			<!--rate-->
+			<div class="flex items-center mb-3">
+                  <span class="text-yellow-400 text-2xl">★</span>
+                  <span class="text-yellow-400 text-2xl">★</span>
+                  <span class="text-yellow-400 text-2xl">★</span>
+                  <span class="text-yellow-400 text-2xl">★</span>
+                  <span class="text-yellow-400 text-2xl">★</span>
+
+                 <span class="ml-2 text-gray-600 text-sm">(4.5/5)</span>
+            </div>
+
+            <!-- Description -->
+            <p class="text-gray-600 mt-5 leading-7">
+                Sleek and spacious cabinet with a contemporary finish for organized storage
+            </p>
+
+            
+			
+			<!-- Product Specification -->
+                <div class="mt-8">
+                    <h2 class="text-2xl font-semibold text-[#3A2618] mb-4">
+                        Product Specifications
+                    </h2>
+
+                    <div class="grid grid-cols-2 gap-y-3 text-gray-700">
+
+                        <span class="font-semibold">Material</span>
+                        <span>PlyWood</span>
+
+                        <span class="font-semibold">Color</span>
+                        <span>Green and White</span>
+
+                        <span class="font-semibold">Dimensions</span>
+                        <span>30 × 40 × 20 cm</span>
+
+                        <span class="font-semibold">Weight</span>
+                        <span>30 kg</span>
+
+                        <span class="font-semibold">Warranty</span>
+                        <span>2 Year</span>
+
+                        
+
+                    </div>
+                </div>
+
+            <!-- Quantity -->
+			
+
+<h1 class="text-xl font-bold mt-10">Quantity</h1>
+<div class="quantity">
+
+    <button class="-mt-10 border-2 border-black " onclick="decrease()">-</button>
+
+    <input class="-mt-10 border-2 border-black" type="text" id="quantity" value="1" readonly>
+
+    <button class="-mt-10 border-2 border-black " onclick="increase()">+</button>
+
+</div>
+
+<script>
+
+function increase() {
+    let qty = document.getElementById("quantity");
+    qty.value = Number(qty.value) + 1;
+}
+
+function decrease() {
+    let qty = document.getElementById("quantity");
+
+    if (Number(qty.value) > 1) {
+        qty.value = Number(qty.value) - 1;
+    }
+}
+
+</script>
+
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="mt-2 flex flex-col sm:flex-row gap-4">
+
+            <button class="w-full bg-[#C68E54]
+			text-white py-3 rounded-lg hover:bg-black transition -mt-3">
+                ADD TO CART
+            </button>
+
+            <button class="w-full bg-[#8B5E3C] text-white py-3 rounded-lg hover:bg-[#6F4527] transition -mt-3">
+                BUY NOW
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>
